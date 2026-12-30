@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="Librart-Management-system.png"
+  <img src="Library-manegement-system.png"
        alt="library-management-system"
        width="900">
 </div>
